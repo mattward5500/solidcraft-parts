@@ -6,15 +6,15 @@
   "publisher": "tangency-labs",
   "repo": "tangency-labs/solidcraft-part-generators",
   "release": {
-    "tag": "v0.5.7",
-    "asset": "part-generators-0.5.7.zip",
-    "sha256": "67e3e17457c01ab615a4a627c404ce59a1bf45c7d7ab8685bc0d36d07817c5bd",
-    "size": 594477991,
-    "commit": "1a37f500c41b8b4a23612e5371c4fd0bbf0d03fd",
+    "tag": "v0.5.8",
+    "asset": "part-generators-0.5.8.zip",
+    "sha256": "13fd74a9654871a28c6fba0ade46ca51b1ca9feb4657bc17bb6e906c5a85cab4",
+    "size": 784646647,
+    "commit": "a50620396f6d35e03fc45a1a7c980dbcc11f1715",
     "artwork": {
-      "asset": "part-generators-card-0.5.7.png",
-      "sha256": "1a828e66397883901098c316d1c912a6df9bf3f2bc5aa471328934622c8c0b5c",
-      "size": 137101,
+      "asset": "part-generators-card-0.5.8.png",
+      "sha256": "4a89d35113d5b3d5ebc9e0d19b02081254e1bd7755a3f5687da3ad97d6d52947",
+      "size": 144888,
       "width": 512,
       "height": 256
     }
